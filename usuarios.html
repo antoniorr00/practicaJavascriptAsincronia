@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Tabla de usuarios</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar insertado dinámicamente -->
+    <script src="nav.js"></script>
+
+    <div class="site-wrap">
+        <h1>LISTADO DE USUARIOS</h1>
+
+        <input type="text" id="filtro" placeholder="Filtrar">
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Acciones</th>
+                    <th>Nombre</th>
+                    <th>Apellidos</th>
+                    <th>Email</th>
+                    <th>Teléfono</th>
+                    <th>Sexo</th>
+                </tr>
+            </thead>
+            <tbody id="tabla-usuarios">
+            </tbody>
+        </table>
+
+        <h3>Editar usuario</h3>
+
+        <form id="formEditar" style="display:none;">
+            <input type="text" id="nombre">
+            <input type="text" id="apellidos">
+            <input type="email" id="email">
+            <input type="text" id="telefono">
+            <select id="sexo">
+                <option>Hombre</option>
+                <option>Mujer</option>
+            </select>
+            <button type="button" id="guardar">Guardar</button>
+        </form>
+    </div>
+
+    <script src="usuarios.js"></script>
+</body>
+
+</html>
